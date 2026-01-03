@@ -117,10 +117,6 @@ Public con As New OleDb.OleDbConnection("Provider=Microsoft.Jet.OLEDB.4.0;Data S
 3. **Data Entry**: Use respective forms to enter sales, purchase, or service data
 4. **Reports**: Generate reports from the Reports menu
 
-## Screenshots
-
-*Add screenshots of your application here*
-
 ## Features in Detail
 
 ### Customer Management
@@ -151,10 +147,6 @@ Public con As New OleDb.OleDbConnection("Provider=Microsoft.Jet.OLEDB.4.0;Data S
 ## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
-
-## License
-
-This project is open source and available under the [MIT License](LICENSE).
 
 ## Contact
 
