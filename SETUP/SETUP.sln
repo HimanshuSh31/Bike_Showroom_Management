@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 9.00
+# Visual Studio 2005
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "SETUP", "SETUP\SETUP.vdproj", "{E6A028FB-0460-4576-9A85-DDAF3FFE3A86}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Default = Debug|Default
+		Release|Default = Release|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E6A028FB-0460-4576-9A85-DDAF3FFE3A86}.Debug|Default.ActiveCfg = Debug
+		{E6A028FB-0460-4576-9A85-DDAF3FFE3A86}.Debug|Default.Build.0 = Debug
+		{E6A028FB-0460-4576-9A85-DDAF3FFE3A86}.Release|Default.ActiveCfg = Release
+		{E6A028FB-0460-4576-9A85-DDAF3FFE3A86}.Release|Default.Build.0 = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

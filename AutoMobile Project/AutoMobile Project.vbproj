@@ -1,0 +1,787 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="3.5">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.21022</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{8F06E7DE-138A-40C9-80C6-78B67854673C}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>AutoMobile_Project.My.MyApplication</StartupObject>
+    <RootNamespace>AutoMobile_Project</RootNamespace>
+    <AssemblyName>AutoMobile Project</AssemblyName>
+    <MyType>WindowsForms</MyType>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>2.0</OldToolsVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <ApplicationIcon>motorcycle.ico</ApplicationIcon>
+    <ManifestCertificateThumbprint>08250FEC52CCAA81A8D58CD6D95A32AC9EAE9EFC</ManifestCertificateThumbprint>
+    <ManifestKeyFile>AutoMobile Project_TemporaryKey.pfx</ManifestKeyFile>
+    <GenerateManifests>true</GenerateManifests>
+    <SignManifests>true</SignManifests>
+    <PublishUrl>C:\Users\himan\Downloads\Programs\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>false</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>false</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>AutoMobile Project.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>AutoMobile Project.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Accessibility" />
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Enterprise.Framework, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Enterprise.InfoStore, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.ReportViewer.Common, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+    <Reference Include="System" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Windows.Forms" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="01 LOGIN.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="29 Add_Designation_Name.Designer.vb">
+      <DependentUpon>29 Add_Designation_Name.vb</DependentUpon>
+    </Compile>
+    <Compile Include="29 Add_Designation_Name.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="30 Add_Emp_QualiFication.Designer.vb">
+      <DependentUpon>30 Add_Emp_QualiFication.vb</DependentUpon>
+    </Compile>
+    <Compile Include="30 Add_Emp_QualiFication.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="28 frm_Add_Parts_Name.Designer.vb">
+      <DependentUpon>28 frm_Add_Parts_Name.vb</DependentUpon>
+    </Compile>
+    <Compile Include="28 frm_Add_Parts_Name.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="31 frm_Add_Vechile_Name.Designer.vb">
+      <DependentUpon>31 frm_Add_Vechile_Name.vb</DependentUpon>
+    </Compile>
+    <Compile Include="31 frm_Add_Vechile_Name.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="09 frm_Custinfo_OnBasis_Id.Designer.vb">
+      <DependentUpon>09 frm_Custinfo_OnBasis_Id.vb</DependentUpon>
+    </Compile>
+    <Compile Include="09 frm_Custinfo_OnBasis_Id.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="10 frm_Custinfo_OnBasis_Name.Designer.vb">
+      <DependentUpon>10 frm_Custinfo_OnBasis_Name.vb</DependentUpon>
+    </Compile>
+    <Compile Include="10 frm_Custinfo_OnBasis_Name.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="08 frm_Customer_Info.Designer.vb">
+      <DependentUpon>08 frm_Customer_Info.vb</DependentUpon>
+    </Compile>
+    <Compile Include="08 frm_Customer_Info.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="12 frm_Delete_CustRecord.Designer.vb">
+      <DependentUpon>12 frm_Delete_CustRecord.vb</DependentUpon>
+    </Compile>
+    <Compile Include="12 frm_Delete_CustRecord.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="24 frm_Delete_EmpSalRecord.Designer.vb">
+      <DependentUpon>24 frm_Delete_EmpSalRecord.vb</DependentUpon>
+    </Compile>
+    <Compile Include="24 frm_Delete_EmpSalRecord.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="06 frm_PartSalesinfo.Designer.vb">
+      <DependentUpon>06 frm_PartSalesinfo.vb</DependentUpon>
+    </Compile>
+    <Compile Include="06 frm_PartSalesinfo.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="38 frm_Part_Sales_Report.Designer.vb">
+      <DependentUpon>38 frm_Part_Sales_Report.vb</DependentUpon>
+    </Compile>
+    <Compile Include="38 frm_Part_Sales_Report.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="27 frm_Servicing_Info.Designer.vb">
+      <DependentUpon>27 frm_Servicing_Info.vb</DependentUpon>
+    </Compile>
+    <Compile Include="27 frm_Servicing_Info.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="22 frm_ShowSalInfo_OnBasis_Date.Designer.vb">
+      <DependentUpon>22 frm_ShowSalInfo_OnBasis_Date.vb</DependentUpon>
+    </Compile>
+    <Compile Include="22 frm_ShowSalInfo_OnBasis_Date.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="18 frm_Delete_Record.Designer.vb">
+      <DependentUpon>18 frm_Delete_Record.vb</DependentUpon>
+    </Compile>
+    <Compile Include="18 frm_Delete_Record.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="13 frm_EnterEmployeeInfo.Designer.vb">
+      <DependentUpon>13 frm_EnterEmployeeInfo.vb</DependentUpon>
+    </Compile>
+    <Compile Include="13 frm_EnterEmployeeInfo.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="19 frm_EnterSal_Of_Empl.Designer.vb">
+      <DependentUpon>19 frm_EnterSal_Of_Empl.vb</DependentUpon>
+    </Compile>
+    <Compile Include="19 frm_EnterSal_Of_Empl.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="03 frm_Mainmenu_form.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="03 frm_Mainmenu_form.Designer.vb">
+      <DependentUpon>03 frm_Mainmenu_form.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="26 frm_Part%27sQuantity_In_Stock.Designer.vb">
+      <DependentUpon>26 frm_Part%27sQuantity_In_Stock.vb</DependentUpon>
+    </Compile>
+    <Compile Include="26 frm_Part%27sQuantity_In_Stock.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="04 frm_PartPurchaseinfo.Designer.vb">
+      <DependentUpon>04 frm_PartPurchaseinfo.vb</DependentUpon>
+    </Compile>
+    <Compile Include="04 frm_PartPurchaseinfo.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="16 frm_ShowRecord_OnBasis_Designation.Designer.vb">
+      <DependentUpon>16 frm_ShowRecord_OnBasis_Designation.vb</DependentUpon>
+    </Compile>
+    <Compile Include="16 frm_ShowRecord_OnBasis_Designation.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="15 frm_showRecord_OnBasis_Name.Designer.vb">
+      <DependentUpon>15 frm_showRecord_OnBasis_Name.vb</DependentUpon>
+    </Compile>
+    <Compile Include="15 frm_showRecord_OnBasis_Name.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="20 frm_ShowSalInfo_OnBasis_Id.Designer.vb">
+      <DependentUpon>20 frm_ShowSalInfo_OnBasis_Id.vb</DependentUpon>
+    </Compile>
+    <Compile Include="20 frm_ShowSalInfo_OnBasis_Id.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="32 frm_Show_PartsName_List.Designer.vb">
+      <DependentUpon>32 frm_Show_PartsName_List.vb</DependentUpon>
+    </Compile>
+    <Compile Include="32 frm_Show_PartsName_List.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="21 frm_Show_SalInfo_OnBasis_Name.Designer.vb">
+      <DependentUpon>21 frm_Show_SalInfo_OnBasis_Name.vb</DependentUpon>
+    </Compile>
+    <Compile Include="21 frm_Show_SalInfo_OnBasis_Name.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="11 frm_Update_CustRecord.Designer.vb">
+      <DependentUpon>11 frm_Update_CustRecord.vb</DependentUpon>
+    </Compile>
+    <Compile Include="11 frm_Update_CustRecord.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="17 frm_Update_EmpRecord.Designer.vb">
+      <DependentUpon>17 frm_Update_EmpRecord.vb</DependentUpon>
+    </Compile>
+    <Compile Include="17 frm_Update_EmpRecord.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="23 frm_Update_EmpSalRecord.Designer.vb">
+      <DependentUpon>23 frm_Update_EmpSalRecord.vb</DependentUpon>
+    </Compile>
+    <Compile Include="23 frm_Update_EmpSalRecord.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="05 frm_VechilePurchaseInfo.Designer.vb">
+      <DependentUpon>05 frm_VechilePurchaseInfo.vb</DependentUpon>
+    </Compile>
+    <Compile Include="05 frm_VechilePurchaseInfo.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="25 frm_VechileQuantity_In_Stock.Designer.vb">
+      <DependentUpon>25 frm_VechileQuantity_In_Stock.vb</DependentUpon>
+    </Compile>
+    <Compile Include="25 frm_VechileQuantity_In_Stock.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="07 frm_VechileSalesinfo.Designer.vb">
+      <DependentUpon>07 frm_VechileSalesinfo.vb</DependentUpon>
+    </Compile>
+    <Compile Include="07 frm_VechileSalesinfo.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="39 frm_Vechile_Purchase_Report.Designer.vb">
+      <DependentUpon>39 frm_Vechile_Purchase_Report.vb</DependentUpon>
+    </Compile>
+    <Compile Include="39 frm_Vechile_Purchase_Report.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="40 frm_Vechile_Purchase_Stock_Report.Designer.vb">
+      <DependentUpon>40 frm_Vechile_Purchase_Stock_Report.vb</DependentUpon>
+    </Compile>
+    <Compile Include="40 frm_Vechile_Purchase_Stock_Report.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AutomobileDataSet.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>AutomobileDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="AutomobileDataSet1.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>AutomobileDataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="ColorUpdate.Designer.vb">
+      <DependentUpon>ColorUpdate.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ColorUpdate.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="14 frm_ShowRecord_OnBasis_Id.Designer.vb">
+      <DependentUpon>14 frm_ShowRecord_OnBasis_Id.vb</DependentUpon>
+    </Compile>
+    <Compile Include="14 frm_ShowRecord_OnBasis_Id.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="36 frm_Part_Purchase_Report.Designer.vb">
+      <DependentUpon>36 frm_Part_Purchase_Report.vb</DependentUpon>
+    </Compile>
+    <Compile Include="36 frm_Part_Purchase_Report.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="myconnection.vb" />
+    <Compile Include="Part_Purchase_CrystalReport.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Part_Purchase_CrystalReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Part_Purchase_Dataset.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Part_Purchase_Dataset.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Part_Purchase_Stock_CrystalReport.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Part_Purchase_Stock_CrystalReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Part_Purchase_Stock_DataSet.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Part_Purchase_Stock_DataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="37 frm_Part_Purchase_Stock_Report.Designer.vb">
+      <DependentUpon>37 frm_Part_Purchase_Stock_Report.vb</DependentUpon>
+    </Compile>
+    <Compile Include="37 frm_Part_Purchase_Stock_Report.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Part_Sales_CrystalReport.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Part_Sales_CrystalReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Part_Sales_DataSet.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Part_Sales_DataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="33 Service_ConditionOf_Vechile.Designer.vb">
+      <DependentUpon>33 Service_ConditionOf_Vechile.vb</DependentUpon>
+    </Compile>
+    <Compile Include="33 Service_ConditionOf_Vechile.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="34 Servicing_CustomerandMechanic_Observation.Designer.vb">
+      <DependentUpon>34 Servicing_CustomerandMechanic_Observation.vb</DependentUpon>
+    </Compile>
+    <Compile Include="34 Servicing_CustomerandMechanic_Observation.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="35 Servicing_Parts_For_Vechile.Designer.vb">
+      <DependentUpon>35 Servicing_Parts_For_Vechile.vb</DependentUpon>
+    </Compile>
+    <Compile Include="35 Servicing_Parts_For_Vechile.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="02 SPLASH.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Vechile_Purchase_CrystalReport.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Vechile_Purchase_CrystalReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Vechile_Purchase_DataSet.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Vechile_Purchase_DataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Vechile_Purchase_Stock_CrystalReport.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Vechile_Purchase_Stock_CrystalReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Vechile_Purchase_Stock_DataSet.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Vechile_Purchase_Stock_DataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Vechile_Sales_CrystalReport.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Vechile_Sales_CrystalReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Vechile_Sales_DataSet.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Vechile_Sales_DataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="41 Vechile_Sales_Report.Designer.vb">
+      <DependentUpon>41 Vechile_Sales_Report.vb</DependentUpon>
+    </Compile>
+    <Compile Include="41 Vechile_Sales_Report.vb">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="01 LOGIN.resx">
+      <DependentUpon>01 LOGIN.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="29 Add_Designation_Name.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>29 Add_Designation_Name.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="30 Add_Emp_QualiFication.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>30 Add_Emp_QualiFication.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="28 frm_Add_Parts_Name.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>28 frm_Add_Parts_Name.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="31 frm_Add_Vechile_Name.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>31 frm_Add_Vechile_Name.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="09 frm_Custinfo_OnBasis_Id.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>09 frm_Custinfo_OnBasis_Id.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="10 frm_Custinfo_OnBasis_Name.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>10 frm_Custinfo_OnBasis_Name.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="08 frm_Customer_Info.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>08 frm_Customer_Info.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="12 frm_Delete_CustRecord.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>12 frm_Delete_CustRecord.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="24 frm_Delete_EmpSalRecord.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>24 frm_Delete_EmpSalRecord.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="18 frm_Delete_Record.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>18 frm_Delete_Record.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="13 frm_EnterEmployeeInfo.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>13 frm_EnterEmployeeInfo.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="19 frm_EnterSal_Of_Empl.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>19 frm_EnterSal_Of_Empl.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="03 frm_Mainmenu_form.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>03 frm_Mainmenu_form.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="26 frm_Part%27sQuantity_In_Stock.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>26 frm_Part%27sQuantity_In_Stock.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="04 frm_PartPurchaseinfo.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>04 frm_PartPurchaseinfo.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="06 frm_PartSalesinfo.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>06 frm_PartSalesinfo.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="38 frm_Part_Sales_Report.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>38 frm_Part_Sales_Report.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="27 frm_Servicing_Info.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>27 frm_Servicing_Info.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="16 frm_ShowRecord_OnBasis_Designation.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>16 frm_ShowRecord_OnBasis_Designation.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="15 frm_showRecord_OnBasis_Name.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>15 frm_showRecord_OnBasis_Name.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="22 frm_ShowSalInfo_OnBasis_Date.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>22 frm_ShowSalInfo_OnBasis_Date.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="20 frm_ShowSalInfo_OnBasis_Id.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>20 frm_ShowSalInfo_OnBasis_Id.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="32 frm_Show_PartsName_List.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>32 frm_Show_PartsName_List.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="21 frm_Show_SalInfo_OnBasis_Name.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>21 frm_Show_SalInfo_OnBasis_Name.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="11 frm_Update_CustRecord.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>11 frm_Update_CustRecord.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="17 frm_Update_EmpRecord.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>17 frm_Update_EmpRecord.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="23 frm_Update_EmpSalRecord.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>23 frm_Update_EmpSalRecord.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="05 frm_VechilePurchaseInfo.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>05 frm_VechilePurchaseInfo.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="25 frm_VechileQuantity_In_Stock.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>25 frm_VechileQuantity_In_Stock.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="07 frm_VechileSalesinfo.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>07 frm_VechileSalesinfo.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="39 frm_Vechile_Purchase_Report.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>39 frm_Vechile_Purchase_Report.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="40 frm_Vechile_Purchase_Stock_Report.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>40 frm_Vechile_Purchase_Stock_Report.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ColorUpdate.resx">
+      <DependentUpon>ColorUpdate.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="14 frm_ShowRecord_OnBasis_Id.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>14 frm_ShowRecord_OnBasis_Id.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="36 frm_Part_Purchase_Report.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>36 frm_Part_Purchase_Report.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Part_Purchase_CrystalReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Part_Purchase_CrystalReport.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Part_Purchase_Stock_CrystalReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Part_Purchase_Stock_CrystalReport.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="37 frm_Part_Purchase_Stock_Report.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>37 frm_Part_Purchase_Stock_Report.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Part_Sales_CrystalReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Part_Sales_CrystalReport.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="33 Service_ConditionOf_Vechile.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>33 Service_ConditionOf_Vechile.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="34 Servicing_CustomerandMechanic_Observation.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>34 Servicing_CustomerandMechanic_Observation.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="35 Servicing_Parts_For_Vechile.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>35 Servicing_Parts_For_Vechile.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="02 SPLASH.resx">
+      <DependentUpon>02 SPLASH.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Vechile_Purchase_CrystalReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Vechile_Purchase_CrystalReport.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Vechile_Purchase_Stock_CrystalReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Vechile_Purchase_Stock_CrystalReport.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Vechile_Sales_CrystalReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Vechile_Sales_CrystalReport.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="41 Vechile_Sales_Report.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>41 Vechile_Sales_Report.vb</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+      <SubType>
+      </SubType>
+    </None>
+    <None Include="Part_Purchase_Dataset.xsc">
+      <DependentUpon>Part_Purchase_Dataset.xsd</DependentUpon>
+    </None>
+    <None Include="Part_Purchase_Dataset.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Part_Purchase_Dataset.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="Part_Purchase_Dataset.xss">
+      <DependentUpon>Part_Purchase_Dataset.xsd</DependentUpon>
+    </None>
+    <None Include="Part_Purchase_Stock_DataSet.xsc">
+      <DependentUpon>Part_Purchase_Stock_DataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Part_Purchase_Stock_DataSet.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Part_Purchase_Stock_DataSet.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="Part_Purchase_Stock_DataSet.xss">
+      <DependentUpon>Part_Purchase_Stock_DataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Part_Sales_DataSet.xsc">
+      <DependentUpon>Part_Sales_DataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Part_Sales_DataSet.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Part_Sales_DataSet.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="Part_Sales_DataSet.xss">
+      <DependentUpon>Part_Sales_DataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Vechile_Purchase_DataSet.xsc">
+      <DependentUpon>Vechile_Purchase_DataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Vechile_Purchase_DataSet.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Vechile_Purchase_DataSet.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="Vechile_Purchase_DataSet.xss">
+      <DependentUpon>Vechile_Purchase_DataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Vechile_Purchase_Stock_DataSet.xsc">
+      <DependentUpon>Vechile_Purchase_Stock_DataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Vechile_Purchase_Stock_DataSet.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Vechile_Purchase_Stock_DataSet.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="Vechile_Purchase_Stock_DataSet.xss">
+      <DependentUpon>Vechile_Purchase_Stock_DataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Vechile_Sales_DataSet.xsc">
+      <DependentUpon>Vechile_Sales_DataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Vechile_Sales_DataSet.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Vechile_Sales_DataSet.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="Vechile_Sales_DataSet.xss">
+      <DependentUpon>Vechile_Sales_DataSet.xsd</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Automobile.mdb">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="motorcycle.ico" />
+    <None Include="AutoMobile Project_TemporaryKey.pfx" />
+    <None Include="AutomobileDataSet.xsc">
+      <DependentUpon>AutomobileDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="AutomobileDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>AutomobileDataSet.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="AutomobileDataSet.xss">
+      <DependentUpon>AutomobileDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="AutomobileDataSet1.xsc">
+      <DependentUpon>AutomobileDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="AutomobileDataSet1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>AutomobileDataSet1.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="AutomobileDataSet1.xss">
+      <DependentUpon>AutomobileDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="Resources\pexels-rahul-soni-92665621.jpg" />
+    <None Include="Resources\pexels-rahul-soni-9266562.jpg" />
+    <None Include="Resources\LOGO.png" />
+    <None Include="Resources\channels4_profile.jpg" />
+    <None Include="Resources\logintxt.png" />
+    <None Include="Resources\login1.png" />
+    <None Include="Resources\hero-motocorp-dhamtari-motorcycle-dealers-1hn8yyrr71.jpg" />
+    <None Include="Resources\360_F_72071785_iWP4jgsalJFR1YdiumPMboDHHOZhA3Wi.jpg" />
+    <None Include="Resources\pngtree-background-biru-keren-dan-kosong-abstract-untuk-template-desain-ppt-image_759974.jpg" />
+    <None Include="Resources\Customer Form Background.png" />
+    <None Include="Resources\TVS-Apache-RR310-Wallpaper.jpg" />
+    <None Include="Resources\TVS Apache - RTR 4 Bike Series-675x357 Pix-03.jpg" />
+    <None Include="Resources\tvs-ntorq-125.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{967B4E0D-AD0C-4609-AB67-0FA40C0206D8}" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.2.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 2.0 %28x86%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.0 %28x86%29</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
