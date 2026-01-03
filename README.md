@@ -159,8 +159,7 @@ This project is open source and available under the [MIT License](LICENSE).
 ## Contact
 
 **Himanshu Sharma**
-- GitHub: [@YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)
-- LinkedIn: [Himanshu Sharma](https://www.linkedin.com/in/YOUR_LINKEDIN)
+- LinkedIn: [Himanshu Sharma](https://www.linkedin.com/in/himanshush31/)
 
 ## Acknowledgments
 
